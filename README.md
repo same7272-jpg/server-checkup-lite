@@ -20,5 +20,9 @@ Rocky Linux 9.9 / 8.10, CentOS 7, Ubuntu 24.04 에서 실행 확인했습니다.
 ## 전체판
 전체판은 SELinux·firewalld·auditd·SSH 설정·계정·로그인 실패·dnf 보안 권고·시간 동기화 점검, 매일 자동 점검 + 이상 시 메일, 사용설명서·보안점검·장애대응 PDF 3종을 포함합니다. 크몽 [Rocky 리눅스 서버 점검 스크립트+보안 체크리스트](https://kmong.com/gig/966909)에서 구할 수 있어요.
 
+전체판 실행 예시 (Rocky Linux 9 테스트 서버):
+
+![전체판 실행 예시](docs/full-kit-sample-output.jpg)
+
 ## 라이선스
 MIT
